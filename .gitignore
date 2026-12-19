@@ -1,0 +1,11 @@
+# Java compiled files
+*.class
+build/
+
+# Eclipse generated files
+.settings/
+.classpath
+.project
+
+# Logs
+*.log
