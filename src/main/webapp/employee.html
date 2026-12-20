@@ -1,36 +1,32 @@
+
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Employee Search</title>
+    <title>Employee Details</title>
 </head>
 <body>
 
-    <h2>Search Employee</h2>
+    <h2>Employee Details</h2>
 
     <form action="Employee" method="get">
 
         Employee ID:
-
-        <input type="number" name="id">
-        <br><br>
-        
-        
-        EmployeeName :
-        
-        <input type="text" name="empName">
+        <input type="number" name="id" min="1" required>
         <br><br>
 
-        Department :
-        
-        <input type="text" name="dept">
+        Employee Name:
+        <input type="text" name="empName" required>
         <br><br>
-        
+
+        Department:
+        <input type="text" name="dept" required>
+        <br><br>
+
         Salary:
-
-        <input type="number" name="salary">
+        <input type="number" name="salary" min="1" required>
         <br><br>
 
-        <button type="submit">Search</button>
+        <button type="submit">Submit</button>
 
     </form>
 
