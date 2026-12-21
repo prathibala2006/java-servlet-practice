@@ -1,11 +1,19 @@
+
 # Java compiled files
 *.class
 build/
+
+# Maven generated files
+target/
 
 # Eclipse generated files
 .settings/
 .classpath
 .project
 
-# Logs
+# IntelliJ files
+.idea/
+*.iml
+
+# Log files
 *.log
