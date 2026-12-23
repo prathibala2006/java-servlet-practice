@@ -2,6 +2,8 @@ package com.employee;
 
 import java.io.IOException;
 import java.io.PrintWriter;
+
+import javax.servlet.RequestDispatcher;
 import javax.servlet.ServletException;
 
 import javax.servlet.annotation.WebServlet;
@@ -94,16 +96,19 @@ public class EmployeeRegisterServlet extends HttpServlet{
 		
 		
 		
-		if(isValid) {
-		out.println("<h2>Employee Registration Details</h2>");
-		out.println("<p>Employee ID: " + id + "</p>");
-		out.println("<p>Employee Name: " + name + "</p>");
-		out.println("<p>Department: " + department + "</p>");
-		out.println("<p>Salary: " + salary + "</p>");
-		}
-		if(!isValid) {
-			out.println("<h2> Invalid Information ReEnter Information  </h2>");
-		}
+		if (isValid) {
+
+            RequestDispatcher rd =
+            		request.getRequestDispatcher("EmployeeSuccess");
+
+            rd.forward(request, response);
+
+        } else {
+
+            out.println("<h2>Invalid Employee Details</h2>");
+            out.println("<p>Please check your input and try again.</p>");
+
+        }
 		
 				
 		
